@@ -216,7 +216,7 @@ class DiskAnalyzerApp:
             excel_path=excel_path,
             min_size_byte=min_size_byte,
             filter_name=filter_name,
-            logger_func=print,
+            logger_func=self.log_message,
         )
 
     def run_embedded_visualizer(self, excel_path, min_size_gb):
