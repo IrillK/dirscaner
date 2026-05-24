@@ -1,0 +1,15 @@
+# Байт-код и кэш
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальные окружения
+venv/
+.env/
+.venv/
+
+# Файлы конфигурации окружения
+.env
+.env.local
+.env.*.local
+!/.env.example
